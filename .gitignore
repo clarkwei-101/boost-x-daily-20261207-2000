@@ -1,0 +1,11 @@
+node_modules/
+output/
+.git/
+*.out
+kit/
+transcripts.tar.gz
+keypair.json
+.main.ts.baseline
+!.makefun/
+!.makefun/owner.json
+!.makefun/freshness.json
